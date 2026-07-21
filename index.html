@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Run Quick</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <section class="game-card">
+        <header class="game-header">
+          <div>
+            <h1>Run Quick</h1>
+            <p>Escape the police, leap over obstacles, and collect coins.</p>
+          </div>
+          <div class="controls">
+            <span>↑ Jump</span>
+            <span>← Move left</span>
+            <span>→ Move right</span>
+            <span>↓ Somersault</span>
+          </div>
+        </header>
+
+        <canvas id="gameCanvas" width="960" height="540" aria-label="Run Quick game"></canvas>
+
+        <footer class="game-footer">
+          <p>Coins are worth 1 point each and every 4,000 points raises the level.</p>
+          <p>Press R after a capture to restart.</p>
+        </footer>
+      </section>
+    </main>
+
+    <script type="module" src="./game.js"></script>
+  </body>
+</html>
